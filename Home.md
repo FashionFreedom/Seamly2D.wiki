@@ -3,6 +3,7 @@ Welcome to the Seamly2D wiki!
 Create a Pull Request:
 1. Read our Contributing.md file from the main repo. Do not make your pull request using your own repo, make a branch in the Seamly2D repo. Follow the naming convention for pull requests.
 [CONTRIBUTING.md](https://github.com/FashionFreedom/Seamly2D/blob/develop/CONTRIBUTING.md) 
+2. Checkout the develop branch on your local machine. Create a new branch using the naming convention. Make changes to your new branch. Test your code build in Qt. If no build errors, run the app in Qt and exercise your code. If all ok, then push your branch to the Seamly2D build. Select your new branch in the Seamly2D git repo, and select the button to **Create a Pull Request**
 
 Process a Pull Request:
 1. Review process of pull request:
