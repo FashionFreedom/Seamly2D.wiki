@@ -1,2 +1,3 @@
-Code style is an issue in our code base.
-Let's discuss how to achieve best results.
+# Code style
+
+## Discussion on how to improve readability and maintainability.
