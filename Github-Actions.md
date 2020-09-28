@@ -1,4 +1,4 @@
-# Github builds with Actions
+# Github Actions
 
 ## Windows
 
