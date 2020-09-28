@@ -1,4 +1,4 @@
-# Local builds with Qt
+# Qt
 
 ## Qt install
 Download & run from **[https://www.qt.io/download-open-source](https://www.qt.io/download-open-source)**. 
