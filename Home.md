@@ -1,4 +1,4 @@
-# Seamly2D Developer wiki
+# Developer wiki
 
 ## Table of Contents
 1. [Code Style](#Code-Style)
