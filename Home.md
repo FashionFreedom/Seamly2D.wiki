@@ -8,6 +8,7 @@
 5. [Github builds using Github Actions](#build)
 6. [Other builds](#other-builds)
 7. [Releases](#releases)
+8. [Changelog](#changelog)
 
 
 
