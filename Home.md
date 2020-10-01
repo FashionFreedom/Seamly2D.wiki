@@ -6,9 +6,9 @@
 3. [Pull Requests](#pull-requests)
 4. [Qt](#qt)
 5. [Github Actions](#githug-actions)
-6. [Build locally on Windows 10 64-bit](#build-on-windows-10)
-7. [Releases](#releases)
-8. [Changelog](#changelog)
+6. [Releases](#releases)
+7. [Changelog](#changelog)
+8. [Build locally on Windows 10 64-bit](#build-on-windows-10)
 
 
 
