@@ -6,7 +6,7 @@
 3. [Pull Requests](#pull-requests)
 4. [Qt](#qt)
 5. [Github Actions](#githug-actions)
-6. [Other builds](#other-builds)
+6. [Build locally on Windows 10 64-bit](#Build on Windows 10)
 7. [Releases](#releases)
 8. [Changelog](#changelog)
 
