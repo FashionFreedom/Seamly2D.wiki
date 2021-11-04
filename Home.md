@@ -10,6 +10,6 @@
 6. [Releases](https://github.com/FashionFreedom/Seamly2D/wiki/Releases)
 7. [Changelog](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)
 
-![](https://openclipart.org/download/270119/rowingteam.svg)
+![](https://i.insider.com/555deb35eab8eabb22d948fa?width=400&format=jpeg&auto=webp)
 
 
