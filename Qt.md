@@ -21,5 +21,5 @@
 If you're compiling with MSVC on Windows 64-bit, you may need to add "**QMAKE_MSC_VER=xxxx**" (for MSVC 2017 this is '1910') to your **C:\Qt\\<version\>\msvc2017_64mkspecs\win32-msvc\qmake.conf** file to resolve the compiler message "**msvc-version.conf loaded but QMAKE_MSC_VER isn't set**".
 See more about this message here: [https://stackoverflow.com/questions/53665166/qmake-msc-ver-isnt-set](https://stackoverflow.com/questions/53665166/qmake-msc-ver-isnt-set). If you don't have the Qt source files you won't have Qt's configure.bat utility mentioned in the fixes for this error - you'll have to set this value manually in **qmake.conf** in your msvc **qmake** make spec directory.
 
-![](https://tulanehullabaloo.com/wp-content/uploads/2019/02/Beach-Volleyball-2-475x317.jpg)
+![](https://johnrieber.files.wordpress.com/2019/10/japanese-gymnastic-pyramids.jpg)
 
