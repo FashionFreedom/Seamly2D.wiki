@@ -1,4 +1,3 @@
-# Best Practices for Team Development
 * Create a clone of the repo. Create a fork only if you're trying to be experimental.
 * Create a new branch from 'develop' to work on an issue.
 * Name the branch using the issue name or number
