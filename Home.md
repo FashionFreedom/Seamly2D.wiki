@@ -10,6 +10,6 @@
 6. [Releases](#releases)
 7. [Changelog](#changelog)
 
+![](https://openclipart.org/download/270119/rowingteam.svg)
 
-![](https://openclipart.org/image/800px/4516)
 
