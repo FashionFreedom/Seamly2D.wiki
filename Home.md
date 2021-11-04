@@ -7,7 +7,7 @@
 3. [Pull Requests](https://github.com/FashionFreedom/Seamly2D/wiki/Pull-Requests)
 4. [Qt](#qt)
 5. [Github Actions](#githug-actions)
-6. [Releases](#releases)
+6. [Releases](https://github.com/FashionFreedom/Seamly2D/wiki/Releases)
 7. [Changelog](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)
 
 ![](https://openclipart.org/download/270119/rowingteam.svg)
