@@ -6,3 +6,5 @@
 * Push changes up to the published branch frequently, daily.
 * Build & test the branch locally before making a Pull Request. Use QtCreator or your preferred build tools. Import a test pattern & create a layout. If no problems, make a Pull Request. We can provide a test pattern, just ask.
 * Don’t “Hold” a Pull Request Until the Job is “Done”. Don't make monster Pull Requests - break it down as much as possible and make PRs as small as possible.
+
+![](https://openclipart.org/download/270119/rowingteam.svg)
