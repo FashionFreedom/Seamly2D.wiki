@@ -1,1 +1,0 @@
-![](https://openclipart.org/download/270119/rowingteam.svg)
