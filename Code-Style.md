@@ -1,6 +1,4 @@
-# Code style
-
-## Discussion on how to improve readability and maintainability.
+# Best Practices for readability and maintainability
 
 
 
