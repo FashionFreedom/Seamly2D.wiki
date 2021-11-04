@@ -10,6 +10,6 @@
 6. [Releases](https://github.com/FashionFreedom/Seamly2D/wiki/Releases)
 7. [Changelog](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)
 
-![](https://i.insider.com/555deb35eab8eabb22d948fa?width=400&format=jpeg&auto=webp)
+![](https://i.insider.com/555df0576da8113b712bdb81?width=800&format=jpeg&auto=webp)
 
 
