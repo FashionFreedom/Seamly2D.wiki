@@ -1,4 +1,4 @@
-# Best Practices for readability and maintainability
+# Best Practices for great code that's readable and maintainable
 
 
 
