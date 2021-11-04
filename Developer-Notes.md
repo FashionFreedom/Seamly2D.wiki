@@ -1,6 +1,4 @@
-### Developer Notes
-
-**Getting Started with our repo**
+# Getting Started with our repo**
 * Create a clone of the repo to work on an issue. Create a fork only if you're trying to be very experimental.
 * Create a new branch from 'develop' to work on an issue.
 * Name the branch using the issue name or number
