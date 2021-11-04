@@ -7,3 +7,6 @@
 * Push your branch to the Seamly2D repo. Select your new branch & select **Create a Pull Request** button  
 * Check if the pull request passed automated testing   
 * The reviewer will comment if changes are needed. Make changes, test, and push your changes  
+
+
+![](https://openclipart.org/image/800px/4516)
