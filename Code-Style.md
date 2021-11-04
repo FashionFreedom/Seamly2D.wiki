@@ -4,4 +4,4 @@
 
 
 
-![](https://philadelphiadance.org/dancejournal/wp-content/uploads/2020/01/1929974_35213210071_2859_n-1-604x381.jpg)
+![](https://237jzd2nbeeb3ocdpdcjau97-wpengine.netdna-ssl.com/wp-content/uploads/2018/10/All-Blacks-600x331.jpg)
