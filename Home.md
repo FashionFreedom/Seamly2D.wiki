@@ -1,7 +1,7 @@
 # Developer wiki
 
 ## Table of Contents
-1. [Developer Notes](#dev-notes)
+1. [Developer Notes](https://github.com/FashionFreedom/Seamly2D/wiki/Developer-Notes)
 1. [Code Style](https://github.com/FashionFreedom/Seamly2D/wiki/Code-Style)
 2. [Issues](#issues)
 3. [Pull Requests](#pull-requests)
