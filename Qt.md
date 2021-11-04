@@ -31,3 +31,4 @@ In the left hand menu select **Debug** or **Release**. Select the green Run arro
 ## Common Error messages
 If you're compiling with MSVC_2017 (version 1910) on Windows 64-bit, you may need to add "**QMAKE_MSC_VER=1910**" to your **C:\Qt\\<version\>\msvc2017_64mkspecs\win32-msvc\qmake.conf** file to resolve this compiler message "**msvc-version.conf loaded but QMAKE_MSC_VER isn't set**".
 See more about this message here: [https://stackoverflow.com/questions/53665166/qmake-msc-ver-isnt-set](https://stackoverflow.com/questions/53665166/qmake-msc-ver-isnt-set). If you don't have the Qt source files you won't have Qt's configure.bat utility mentioned in the fixes for this error - you'll have to set this value manually in **qmake.conf** in your msvc **qmake** make spec directory.
+
