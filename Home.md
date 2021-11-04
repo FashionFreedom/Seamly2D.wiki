@@ -4,7 +4,7 @@
 1. [Developer Notes](https://github.com/FashionFreedom/Seamly2D/wiki/Developer-Notes)
 1. [Code Style](https://github.com/FashionFreedom/Seamly2D/wiki/Code-Style)
 2. [Issues](#issues)
-3. [Pull Requests](#pull-requests)
+3. [Pull Requests](https://github.com/FashionFreedom/Seamly2D/wiki/Pull-Requests)
 4. [Qt](#qt)
 5. [Github Actions](#githug-actions)
 6. [Releases](#releases)
