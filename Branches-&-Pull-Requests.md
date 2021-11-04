@@ -1,3 +1,4 @@
+# Github Best Practices for Developing as a Team
 * Create a clone of the repo. Create a fork only if you're trying to be experimental.
 * Create a new branch from 'develop' to work on an issue.
 * Name the branch using the issue name or number
