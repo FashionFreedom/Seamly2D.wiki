@@ -8,7 +8,7 @@
 4. [Qt](#qt)
 5. [Github Actions](#githug-actions)
 6. [Releases](#releases)
-7. [Changelog](#changelog)
+7. [Changelog](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)
 
 ![](https://openclipart.org/download/270119/rowingteam.svg)
 
