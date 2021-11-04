@@ -6,7 +6,7 @@
 2. [Issues](#issues)
 3. [Pull Requests](https://github.com/FashionFreedom/Seamly2D/wiki/Pull-Requests)
 4. [Qt](#qt)
-5. [Github Actions](#githug-actions)
+5. [Github Actions](https://github.com/FashionFreedom/Seamly2D/wiki/Github-Actions)
 6. [Releases](https://github.com/FashionFreedom/Seamly2D/wiki/Releases)
 7. [Changelog](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)
 
