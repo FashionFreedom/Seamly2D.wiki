@@ -1,10 +1,10 @@
-# Releases
+Releases is under construction...
+# List of steps to create:
+* Stable Releases
 
-## Stable Releases
+* Weekly Releases
 
-## Weekly Releases
-
-## Test Releases
+* Test Releases
 
 
 ![](https://i.ytimg.com/vi/NEIXNj4jaMY/maxresdefault.jpg)
