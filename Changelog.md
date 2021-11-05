@@ -1,5 +1,5 @@
-# Changelog under construction...
-Steps to add changelog information to pull requests and releases.
+* Changelog under construction...
+* List of steps to add changelog information to pull requests and releases
 
 
 
