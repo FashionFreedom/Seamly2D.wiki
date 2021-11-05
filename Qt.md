@@ -24,5 +24,5 @@
 "**msvc-version.conf loaded but QMAKE_MSC_VER isn't set**" - Add "**QMAKE_MSC_VER=xxxx**" (for MSVC 2017 this is '1910') to your **C:\Qt\\<version\>\msvc2017_64mkspecs\win32-msvc\qmake.conf** file.  Set this value manually in **qmake.conf** in your msvc **qmake** make spec directory. Read more [here](https://stackoverflow.com/questions/53665166/qmake-msc-ver-isnt-set).
 
 
-<img src="https://johnrieber.files.wordpress.com/2019/10/japanese-gymnastic-pyramids.jpg">
+![](https://www.gymnastics.org.au/images/National/Gymsports/Acrobatic_Gymnastics/womens%20groups.JPG)
 
