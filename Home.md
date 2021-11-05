@@ -3,7 +3,7 @@
 1. [Code Style](https://github.com/FashionFreedom/Seamly2D/wiki/Code-Style)
 2. [Issues](https://github.com/FashionFreedom/Seamly2D/wiki/Issues)
 3. [Pull Requests](https://github.com/FashionFreedom/Seamly2D/wiki/Pull-Requests)
-4. [Qt](#qt)
+4. [Qt](https://github.com/FashionFreedom/Seamly2D/wiki/Qt)
 5. [Github Actions](https://github.com/FashionFreedom/Seamly2D/wiki/Github-Actions)
 6. [Releases](https://github.com/FashionFreedom/Seamly2D/wiki/Releases)
 7. [Changelog](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)
