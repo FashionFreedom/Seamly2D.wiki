@@ -1,5 +1,5 @@
 This wiki is under construction.
-If you don't see what you need either here or on the [forum](https://forum.seamly.net) please ask your question on the [forum](https://forum.seamly.net) for best results.
+If you don't see what you need here or on the [forum](https://forum.seamly.net) please ask your question on the [forum](https://forum.seamly.net) for best results.
 
 # Table of Contents
 **1. Code**   
