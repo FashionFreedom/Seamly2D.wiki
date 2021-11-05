@@ -1,6 +1,6 @@
 <img src="https://qt-wiki-uploads.s3.amazonaws.com/images/4/4f/Qt-logo-medium.png" width="100">   
 
-## Install
+## Install Qt
 
 * Download & run from **[https://www.qt.io/download-open-source](https://www.qt.io/download-open-source)**. 
 * During install create an account and select the GPLv3+ license.
