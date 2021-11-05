@@ -1,7 +1,7 @@
 This wiki is under construction.
 If you don't see what you need either here or on the [forum](https://forum.seamly.net) please ask your question on the [forum](https://forum.seamly.net) for best results.
 
-## Table of Contents
+# Table of Contents
 1. [Best Practices for Developers](https://github.com/FashionFreedom/Seamly2D/wiki/Best-Practices-for-Developers)
 1. [Code Style](https://github.com/FashionFreedom/Seamly2D/wiki/Code-Style)
 2. [Issues](https://github.com/FashionFreedom/Seamly2D/wiki/Issues)
