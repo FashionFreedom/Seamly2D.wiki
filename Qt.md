@@ -11,12 +11,12 @@
         * [gcc](https://gcc.gnu.org/) (linux) - _Your distro's gcc package might be easier to install & maintain than downloading & installing from gnu.org_
         * [MSVC](https://visualstudio.microsoft.com/vs/community/) or [MINGW-64](https://www.mingw-w64.org/) (Windows)
 
-## Build Seamly2D with Qt Creator
+## Build with Qt Creator
 * With Git or GitHub Desktop, select your feature branch then run Qt Creator and select project Seamly2D
 * For the first build, in the **Build** top menu select **Run qmake** then **Build Seamly2d** 
 * After the first build you can select **Rebuild Seamly2D** 
 
-## Test Seamly2D with Qt Creator
+## Test with Qt Creator
 * In the left hand menu select **Debug** or **Release**. Select the green **Run** arrow. 
 * Select your test pattern, create details & a layout. If no problems, then your branch is ready for a Pull Request.
 
