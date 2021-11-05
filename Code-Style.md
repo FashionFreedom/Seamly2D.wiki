@@ -1,4 +1,5 @@
-# Best Practices for great code that's readable and maintainable
+# Code Style under construction.
+List of Best Practices for great code that's readable and maintainable.
 
 
 
