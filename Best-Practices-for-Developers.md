@@ -1,4 +1,4 @@
-# Github Best Practices for Team Contributors
+# Github Best Practices for Teams
 ## Clones, Branches, and Pull Requests
 * Create a clone of the repo. Create a fork only if you're trying to be experimental.
 * Create a new branch from 'develop' to work on an issue.
