@@ -1,4 +1,6 @@
 # Github Best Practices
+[Return Home](https://github.com/FashionFreedom/Seamly2D/wiki)
+
 ## Clones, Branches, and Pull Requests
 * Create a clone of the repo. Create a fork only if you're trying to be experimental.
 * Create a new branch from 'develop' to work on an issue.
