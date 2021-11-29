@@ -1,10 +1,10 @@
-Releases is under construction...
-# List of steps to create:
-* Stable Releases
+[Return Home](https://github.com/FashionFreedom/Seamly2D/wiki)
+
+## Create rolling releases:
+
+* Pre-Releases
 
 * Weekly Releases
-
-* Test Releases
 
 
 ![](https://i.ytimg.com/vi/NEIXNj4jaMY/maxresdefault.jpg)
