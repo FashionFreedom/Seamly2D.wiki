@@ -1,4 +1,3 @@
-# Github Best Practices
 [Return Home](https://github.com/FashionFreedom/Seamly2D/wiki)
 
 ## Clones, Branches, and Pull Requests
