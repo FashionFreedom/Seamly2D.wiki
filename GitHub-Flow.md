@@ -10,7 +10,7 @@
 * Immediately publish the branch to the repo. This communicates to the team that you're working on an issue, keeps others from stepping on your toes.
 * Push changes up to the published branch frequently, daily.
 * Build & test the branch locally before making a Pull Request. Use QtCreator or your preferred build tools. Import a test pattern & create a layout. If no problems, make a Pull Request. We can provide a test pattern, just ask.
-* Don’t “Hold” a Pull Request Until the Job is “Done”. Don't make monster Pull Requests - break it down as much as possible and make PRs as small as possible.
+* Don’t “Hold” a Pull Request Until the Job is “Done”. Don't make monster Pull Requests - break it down as much as possible and make PRs as small as possible. Multiple PR's per day is fine.
 
 ** _Notes:_ 
 * We've recently implemented a Rolling Release versioning method with Pre-Releases created from feature branches, and Releases created weekly. 
