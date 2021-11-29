@@ -1,5 +1,5 @@
 [Return Home](https://github.com/FashionFreedom/Seamly2D/wiki)
-## Create releases in GitHub Actions for:
+## Create Rolling Releases with GitHub Actions for:
 
 * Windows
 
