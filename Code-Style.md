@@ -1,6 +1,6 @@
 [Return Home](https://github.com/FashionFreedom/Seamly2D/wiki)
 
-## List of Best Practices for great code that's readable and maintainable
+## Create great code that's readable and maintainable
 * Under construction
 
 
