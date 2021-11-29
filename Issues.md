@@ -1,6 +1,6 @@
 [Return Home](https://github.com/FashionFreedom/Seamly2D/wiki)
 
-## List of steps to create, label, and respond to Issues
+## Create, label, and respond to Issues
 * Under construction...
 
 
