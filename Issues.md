@@ -1,6 +1,7 @@
-Issues is under construction...
-# List of steps to create, label, and respond to Issues
-
+# Issues
+[
+## List of steps to create, label, and respond to Issues
+* Under construction...
 
 
 
