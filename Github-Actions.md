@@ -1,5 +1,5 @@
-GitHub Actions is under construction...
-# List of steps in GitHub Actions to produce releases for:
+[Return Home](https://github.com/FashionFreedom/Seamly2D/wiki)
+## Create releases in GitHub Actions for:
 
 * Windows
 
