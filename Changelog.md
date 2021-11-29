@@ -1,7 +1,7 @@
-Changelog under construction...
-# List of steps to add changelog information to pull requests and releases
+[Return Home](https://github.com/FashionFreedom/Seamly2D/wiki)
+## List of steps to add changelog information to pull requests and releases
 
-
+* Under construction...
 
 
 
