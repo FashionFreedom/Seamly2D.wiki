@@ -5,7 +5,7 @@
 
 ### Install Qt
 
-* Download & run from **[https://www.qt.io/download-open-source](https://www.qt.io/download-open-source)**. 
+* Download & run installer from **[https://www.qt.io/download-open-source](https://www.qt.io/download-open-source)**. 
 * During install create an account and select the GPLv3+ license.
 * Qt v 5.15.2 (includes Qt Creator)
 * Qt Creator Configuration
