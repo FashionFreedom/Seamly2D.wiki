@@ -1,6 +1,6 @@
 [Return Home](https://github.com/FashionFreedom/Seamly2D/wiki)
 
-## Understanding GitHub Actions
+## Working with GitHub Actions
 
 * Under Construction
 
