@@ -1,5 +1,6 @@
-<img src="https://qt-wiki-uploads.s3.amazonaws.com/images/4/4f/Qt-logo-medium.png" width="100">   
-
+[Return Home](https://github.com/FashionFreedom/Seamly2D/wiki) 
+ 
+<img src="https://qt-wiki-uploads.s3.amazonaws.com/images/4/4f/Qt-logo-medium.png" width="100"><br/>
 ## Use Qt to build on your local PC
 
 ### Install Qt
