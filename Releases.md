@@ -1,10 +1,11 @@
 [Return Home](https://github.com/FashionFreedom/Seamly2D/wiki)
 
-## Create rolling releases:
+## Create Rolling Releases and Pre-Releases for:
 
-* Pre-Releases
+* Windows
 
-* Weekly Releases
+* MacOS
 
+* Linux 
 
 ![](https://i.ytimg.com/vi/NEIXNj4jaMY/maxresdefault.jpg)
