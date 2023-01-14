@@ -1,2 +1,1 @@
-
-![Seamly2D-body-measurements](https://user-images.githubusercontent.com/578399/212459807-3e44bb10-1646-45cd-824c-0eac06d90d8b.png)
+![Seamly2D-body-measurements](https://user-images.githubusercontent.com/578399/212460205-442f74ed-5258-4a1d-aa87-e6f35bc70b95.png)
