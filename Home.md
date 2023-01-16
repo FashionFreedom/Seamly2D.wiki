@@ -1,3 +1,5 @@
+
+![Seamly2D-Purple-Logo-Tagline-1200px-271px](https://user-images.githubusercontent.com/578399/212587664-a54baf3b-12d1-47be-96e7-5b041029a3f2.png)
 This wiki is under construction.
 If you don't see what you need here or on the [forum](https://forum.seamly.net) please ask your question on the [forum](https://forum.seamly.net) for best results.
 
