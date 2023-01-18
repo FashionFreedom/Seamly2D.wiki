@@ -17,7 +17,3 @@ If you don't see what you need here or on the [forum](https://forum.seamly.net) 
     4.1 [Changelog](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)  
 **5. Misc**    
     5.1 [Screenshots](https://github.com/FashionFreedom/Seamly2D/wiki/screenshots)  
-  
-![](https://i.insider.com/555df0576da8113b712bdb81?width=800&format=jpeg&auto=webp)
-
-
