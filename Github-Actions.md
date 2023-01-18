@@ -2,6 +2,8 @@
 
 ## Understanding GitHub Actions
 
+### Previous build issues to watch, they may come back! ...
+
 * 2022-07-10 Linux appimage builds started failing May 31 due to changes to KDE's public key from public.key to Release.gpg. They also changed the location their key file. Also, the gpg format of this key requires the key data to be added directly to Ubuntu's keyring; we can't use apt-key anymore. Apt-key is deprecated but is still available on Ubuntu 20.04 & 22.04. However another problem seems to have occurred since May 31...
 
 * 2022-07-10 Linux appimage build fails, with error message: 
