@@ -5,9 +5,9 @@ If you don't see what you need here or on the [forum](https://forum.seamly.net) 
 
 # Table of Contents
 **1. Code**   
-    1.1 [GitHub Flow](https://github.com/FashionFreedom/Seamly2D/wiki/Github-Flow)  
-    1.2 [Code Style](https://github.com/FashionFreedom/Seamly2D/wiki/Code-Style)  
-    1.3 [Code Style](https://github.com/FashionFreedom/Seamly2D/wiki/Code-Blocks) 
+    1.1 [GitHub Flow](https://github.com/FashionFreedom/Seamly2D/wiki/Github-Flow)    
+    1.2 [Code Style](https://github.com/FashionFreedom/Seamly2D/wiki/Code-Style)    
+    1.3 [Code Style](https://github.com/FashionFreedom/Seamly2D/wiki/Code-Blocks)   
 **2. Repo**  
     2.1 [Issues](https://github.com/FashionFreedom/Seamly2D/wiki/Issues)  
     2.2 [Github Actions](https://github.com/FashionFreedom/Seamly2D/wiki/Github-Actions)  
