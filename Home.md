@@ -16,7 +16,7 @@ If you don't see what you need here or on the [forum](https://forum.seamly.net) 
 **3. Build tools**  
     3.1 [Qt](https://github.com/FashionFreedom/Seamly2D/wiki/Qt)  
 **4. Docs**  
-    4.1 [What the Diff](https://github.com/FashionFreedom/Seamly2D/wiki/What-the-Diff)
+    4.1 [What the Diff](https://github.com/FashionFreedom/Seamly2D/wiki/What-the-Diff)  
     4.2 [Changelog](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)  
 **5. Misc**    
     5.1 [Screenshots](https://github.com/FashionFreedom/Seamly2D/wiki/screenshots)  
