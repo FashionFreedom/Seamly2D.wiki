@@ -14,7 +14,7 @@ This wiki is under construction.  If you don't see what you need here or on the 
     2.3 [Releases](https://github.com/FashionFreedom/Seamly2D/wiki/Releases)  
 **3. Build**  
     3.1 [Qt](https://github.com/FashionFreedom/Seamly2D/wiki/Qt)  
-    3.2 [MacOS signing](https://github.com/FashionFreedom/Seamly2D/wiki/MacOS-signing)   
+    3.2 [Code signing](https://github.com/FashionFreedom/Seamly2D/wiki/Code-signing)   
 **4. Docs**  
     4.1 [What the Diff](https://github.com/FashionFreedom/Seamly2D/wiki/What-the-Diff)  
     4.2 [Changelog](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)  
