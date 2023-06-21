@@ -15,8 +15,9 @@ This wiki is under construction.  If you don't see what you need here or on the 
 **3. Build**  
     3.1 [Qt](https://github.com/FashionFreedom/Seamly2D/wiki/Qt)  
     3.2 [Code signing](https://github.com/FashionFreedom/Seamly2D/wiki/Code-signing)   
-**4. Docs**  
-    4.1 [What the Diff](https://github.com/FashionFreedom/Seamly2D/wiki/What-the-Diff)  
-    4.2 [Changelog](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)  
+**4. Documentation**  
+    4.1 Automated Pull Request comments -- [What the Diff](https://github.com/FashionFreedom/Seamly2D/wiki/What-the-Diff)  
+    4.2 Automated Changelog entries -- [Changelogg](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)  
+    4.3 Automated Code documentation -- [Doxygen](https://www.doxygen.nl/)
 **5. Misc**    
     5.1 [Screenshots](https://github.com/FashionFreedom/Seamly2D/wiki/screenshots)  
