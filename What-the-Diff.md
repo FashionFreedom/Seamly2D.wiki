@@ -1,6 +1,7 @@
 [Return Home](https://github.com/FashionFreedom/Seamly2D/wiki)
 
 ## AI-powered assistant that adds expanded comments to commits
+* 25,000 tokens free each month, about ~10 PRs 
 
 * What-the-diff GitHub app [here](https://github.com/apps/what-the-diff)
 * Website [here](https://whatthediff.ai/)
