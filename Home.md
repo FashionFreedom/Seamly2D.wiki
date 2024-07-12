@@ -4,28 +4,32 @@ This wiki is under construction.  If you don't see what you need here or on the 
 
 # Table of Contents
 **1. Code**   
-    1.1 [GitHub Flow](https://github.com/FashionFreedom/Seamly2D/wiki/Github-Flow)    
-    1.2 [Code Style](https://github.com/FashionFreedom/Seamly2D/wiki/Code-Style)    
-    1.3 [Code Blocks](https://github.com/FashionFreedom/Seamly2D/wiki/Code-Blocks)  
-    1.4 [Codesee](https://github.com/FashionFreedom/Seamly2D/wiki/Codesee) 
+* [GitHub Flow](https://github.com/FashionFreedom/Seamly2D/wiki/Github-Flow)    
+* [Code Style](https://github.com/FashionFreedom/Seamly2D/wiki/Code-Style)    
+* [Code Blocks](https://github.com/FashionFreedom/Seamly2D/wiki/Code-Blocks)  
+* [Codesee](https://github.com/FashionFreedom/Seamly2D/wiki/Codesee) 
   
 **2. Repo**  
-    2.1 [Issues](https://github.com/FashionFreedom/Seamly2D/wiki/Issues)  
-    2.2 [Github Actions](https://github.com/FashionFreedom/Seamly2D/wiki/Github-Actions)  
-    2.3 [Releases](https://github.com/FashionFreedom/Seamly2D/wiki/Releases)  
+* [Issues](https://github.com/FashionFreedom/Seamly2D/wiki/Issues)  
+* [Github Actions](https://github.com/FashionFreedom/Seamly2D/wiki/Github-Actions)  
+* [Releases](https://github.com/FashionFreedom/Seamly2D/wiki/Releases)  
 
 **3. Build**  
-    3.1 [Qt5](https://github.com/FashionFreedom/Seamly2D/wiki/Qt)  
-    3.2 [Code signing](https://github.com/FashionFreedom/Seamly2D/wiki/Code-signing)   
-    3.3 [Qt6](https://github.com/FashionFreedom/Seamly2D/wiki/Qt6)  
+* [Qt5](https://github.com/FashionFreedom/Seamly2D/wiki/Qt)  
+* [Code signing](https://github.com/FashionFreedom/Seamly2D/wiki/Code-signing)   
+* [Qt6](https://github.com/FashionFreedom/Seamly2D/wiki/Qt6)  
 
 **4. Documentation**  
-    4.1 Commenting your C++ code - Follow the Rubin Observatory's excellent guidelines [here](https://developer.lsst.io/cpp/api-docs.html)  
-    4.2 Automated Pull Request comments -- [What the Diff](https://github.com/FashionFreedom/Seamly2D/wiki/What-the-Diff)  
-    4.3 Automated Changelog entries -- [Changelogg](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)  
-    4.4 Automated Code documentation -- [Doxygen](https://www.doxygen.nl/)   
+* Commenting your C++ code - Follow the Rubin Observatory's excellent guidelines [here](https://developer.lsst.io/cpp/api-docs.html)  
+    * [Documenting Classes and Type Aliases](https://developer.lsst.io/cpp/api-docs.html#cpp-doxygen-class-structure)  
+    * [Documenting Enumerated Types](https://developer.lsst.io/cpp/api-docs.html#cpp-doxygen-enum-structure)  
+    * [Documenting Methods and Functions](https://developer.lsst.io/cpp/api-docs.html#cpp-doxygen-method-function-structure)  
+    * [Documenting Constants, Variables, and Data Members](https://developer.lsst.io/cpp/api-docs.html#cpp-doxygen-attribute-constants-structure)  
+* Automated Pull Request comments -- [What the Diff](https://github.com/FashionFreedom/Seamly2D/wiki/What-the-Diff)  
+* Automated Changelog entries -- [Changelogg](https://github.com/FashionFreedom/Seamly2D/wiki/Changelog)  
+* Automated Code documentation -- [Doxygen](https://www.doxygen.nl/)   
 
-**5. Translations**  
+**5. Translations** 
     5.1 [Using QtLinguist](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Using-QtLinguist)  
     5.2 [Using Text Editors](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Text-Editors)  
     5.3 [Using Other Methods](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Outside-Methods)  
