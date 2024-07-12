@@ -20,7 +20,7 @@ This wiki is under construction.  If you don't see what you need here or on the 
 * [Qt6](https://github.com/FashionFreedom/Seamly2D/wiki/Qt6)  
 
 **4. Documentation**  
-* Commenting your C++ code - Follow the Rubin Observatory's excellent guidelines [here](https://developer.lsst.io/cpp/api-docs.html)  
+* Commenting C++ code -- The Rubin Observatory has an excellent guide [here](https://developer.lsst.io/cpp/api-docs.html)  
     * [Documenting Classes and Type Aliases](https://developer.lsst.io/cpp/api-docs.html#cpp-doxygen-class-structure)  
     * [Documenting Enumerated Types](https://developer.lsst.io/cpp/api-docs.html#cpp-doxygen-enum-structure)  
     * [Documenting Methods and Functions](https://developer.lsst.io/cpp/api-docs.html#cpp-doxygen-method-function-structure)  
@@ -30,9 +30,9 @@ This wiki is under construction.  If you don't see what you need here or on the 
 * Automated Code documentation -- [Doxygen](https://www.doxygen.nl/)   
 
 **5. Translations** 
-    5.1 [Using QtLinguist](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Using-QtLinguist)  
-    5.2 [Using Text Editors](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Text-Editors)  
-    5.3 [Using Other Methods](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Outside-Methods)  
+* [Using QtLinguist](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Using-QtLinguist)  
+* [Using Text Editors](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Text-Editors)  
+* [Using Other Methods](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Outside-Methods)  
 
 **6. Misc**    
-    6.1 [Screenshots](https://github.com/FashionFreedom/Seamly2D/wiki/screenshots)  
+* [Screenshots](https://github.com/FashionFreedom/Seamly2D/wiki/screenshots)  
