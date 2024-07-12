@@ -3,7 +3,7 @@
 <img src="https://qt-wiki-uploads.s3.amazonaws.com/images/4/4f/Qt-logo-medium.png" width="100"><br/>
 ## Use Qt to build on your local PC
 
-### Install Qt 
+### 1. Install Qt 
 
 * Download & run the Qt installer from **[https://www.qt.io/download-open-source](https://www.qt.io/download-open-source)**. 
 * During install, create an account and select the GPLv3+ license.
@@ -14,17 +14,17 @@
     * Qt Creator CDB Debugger Support
     * If on Windows, select Debugging Tools for Windows
 
-### Install an IDE if you don't have one
+### 2. Install an IDE if you don't have one
 
 * [Microsoft Visual Studio Code, Community version](https://visualstudio.microsoft.com/vs/community/)
 
-### Build with Qt Creator 
+### 3. Build with Qt Creator 
 
 _This example is for installing on Windows 10_ 
 
-* Pull the latest ```develop``` branch from GitHub. 
-* Run Qt Creator and select project Seamly2D (browse to your github repo and click on Seamly2D.pro)
-* In the left hand menu, select the Project wrench icon to open ```Build Settings```
+* Clone the ```develop``` branch from GitHub (https://github.com/fashionfreedom/seamly2d. 
+* Run Qt Creator and open project Seamly2D (browse to your cloned Seamly2d repo and select the Seamly2D.pro file.)
+* In the left-hand menu, select the Project wrench icon to open ```Build Settings```
     * Select the ```Manage Kits...``` button in upper left   
             * ``Qt Versions`` tab - Select ```Desktop Qt 5.15.2 MSVC2019 64bit```, set as Default, ```Apply```   
             * ``Compilers`` tab - Under C++ select ```Microsoft Visual C++ Compiler 16.11.32630.194 (amd64)```, ```Apply```      
@@ -34,19 +34,20 @@ _This example is for installing on Windows 10_
                     * Check the ```Force UTF-8 MSVC compiler output``` box
                     * Click ```OK```
 
-* For the first build, in the ```Build``` top menu select ```Run qmake``` then ```Build Seamly2D for all configurations```
-* After the first build select ```Rebuild Seamly2D``` 
+* For the first build, in the ```Build``` top menu, select ```Run qmake``` then ```Build Seamly2D for all configurations```
+* For subsequent builds, in the ```BUild``` top menu, select ```Rebuild Seamly2D``` 
 
-### Run in Debug mode with Qt Creator
+### 4. Test with Qt Creator
 
-* In the left hand menu
+* In the left-hand menu
      * Select ```Debug``` under the Desktop icon (looks like a TV)
      * Click the big green ```Run``` triangle with the bug icon
+     * Seamly2D should open and you can begin testing your build
      
-* In Seamly2D, test your build by creating or editing a pattern, creating pattern pieces, and generating a layout. 
-* If If no problems, then your branch is ready for a Pull Request.
+* Test your build by creating or opening a pattern, creating and editing pattern pieces, and generating a layout. 
+* If there are no problems, your branch is ready for a Pull Request.
 
-### Common Error messages
+### 5. Common Error messages
 
 * "msvc-version.conf loaded but QMAKE_MSC_VER isn't set"
      * Edit your ```C:\Qt\5.15.2\msvc2019_64\mkspecs\winrt-x64-msfc2019\qmake.conf``` Qt make configuration file
