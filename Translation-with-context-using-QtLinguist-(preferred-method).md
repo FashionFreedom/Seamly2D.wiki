@@ -16,7 +16,7 @@
 
 2. The source code of Seamly. For this you need to clone the Seamly2D Github repository on your computer. See this tutorial for more explanations : [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 
-### Translating using QtLinguist, Step-by-Step:
+### Translating Seamly2D using QtLinguist, Step-by-Step:
 1. 
 
 
