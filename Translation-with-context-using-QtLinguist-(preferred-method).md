@@ -21,6 +21,7 @@ Note : it is possible to translate Seamly2D only downloading QtLinguist, but the
 
 ### Translating Seamly2D with context using QtLinguist, Step-by-Step:
 1. Open QtCreator, then click on "Open a project" and open the Seamly2D.pro project file at the root of the repository you cloned before.
+
 2. Click on Tools > External > Configure...
 
 <img src="https://github.com/user-attachments/assets/8bbc3d43-2c95-4260-bf6d-67af36a767f3" width="500">
@@ -37,7 +38,7 @@ then click OK.
 
 Doing so, you added to the translation files the necessary information so that QtLinguist could display you the context of the translations.
 
-5.Now open QtLinguist (linguist.exe) by searching Linguist on your computer. On windows it can be found in "C:\Qt\5.15.2\mingw81_64\bin".
+5. Now open QtLinguist (linguist.exe) by searching Linguist on your computer. On windows it can be found in "C:\Qt\5.15.2\mingw81_64\bin".
 
 6. Click "File > Open" and select the translation file you want to modify. The translation files can be found in the \share\translations folder of the cloned repository. To do a full translation of the software in a particular language, you need to finish the translations in those 3 files:
    * measurements_xx_XX.ts
