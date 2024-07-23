@@ -44,6 +44,7 @@ Doing so, you added to the translation files the necessary information so that Q
    * measurements_xx_XX.ts
    * qtbase_xx_XX.ts
    * seamly2d_xx_XX.ts 
+
 where xx corresponds to the corresponding language.
 
 7. Please make sure all the validity checks are activated at the top of the screen. They will warn you at the bottom left of the screen if the translation is incorrect.
