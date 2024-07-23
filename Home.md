@@ -30,7 +30,7 @@ This wiki is under construction.  If you don't see what you need here or on the 
 * Automated Code documentation -- [Doxygen](https://www.doxygen.nl/)   
 
 **5. Translations** 
-* [Using QtLinguist](https://github.com/FashionFreedom/Seamly2D/wiki/Translation-with-context-using-QtLinguist-(preferred-method))  
+* [Using QtLinguist (preferred method)](https://github.com/FashionFreedom/Seamly2D/wiki/Translation-with-context-using-QtLinguist-(preferred-method))  
 * [Using Text Editors](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Text-Editors)  
 * [Using Other Methods](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Outside-Methods)  
 
