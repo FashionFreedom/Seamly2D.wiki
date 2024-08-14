@@ -35,5 +35,8 @@ This wiki is under construction.  If you don't see what you need here or on the 
 * [Using Text Editors](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Text-Editors)  
 * [Using Other Methods](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Outside-Methods)  
 
-**6. Misc**    
-* [Screenshots](https://github.com/FashionFreedom/Seamly2D/wiki/screenshots)  
+**6. Code details**
+* [Clases]
+
+**7. Misc**    
+* [GUI Screenshots](https://github.com/FashionFreedom/Seamly2D/wiki/screenshots)  
