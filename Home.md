@@ -36,7 +36,7 @@ This wiki is under construction.  If you don't see what you need here or on the 
 * [Using Other Methods](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Outside-Methods)  
 
 **6. Code details**
-* [Clases]
+* [Classes](https://github.com/FashionFreedom/Seamly2D/wiki/Classes)  
 
 **7. Misc**    
 * [GUI Screenshots](https://github.com/FashionFreedom/Seamly2D/wiki/screenshots)  
