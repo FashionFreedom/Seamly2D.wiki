@@ -1,6 +1,7 @@
 
 ![Seamly2D-Purple-Logo-Tagline-1200px-271px](https://user-images.githubusercontent.com/578399/212587664-a54baf3b-12d1-47be-96e7-5b041029a3f2.png)
-This wiki is under construction.  If you don't see what you need here or on the [forum](https://forum.seamly.net) please ask your question on the [forum](https://forum.seamly.net) for best results.
+This developer wiki is under construction.   
+For developer issues, questions, and concerns, please post to our repo's [discussion area](https://github.com/FashionFreedom/Seamly2D/discussions) here on GH.
 
 # Table of Contents
 **1. Code**   
@@ -20,6 +21,7 @@ This wiki is under construction.  If you don't see what you need here or on the 
 * [Qt6](https://github.com/FashionFreedom/Seamly2D/wiki/Qt6)  
 
 **4. Documentation**  
+* [Doxygen docs](https://fashionfreedom.github.io/Seamly2D/)
 * Commenting C++ code -- The Rubin Observatory has an excellent guide [here](https://developer.lsst.io/cpp/api-docs.html)  
     * [Documenting Classes and Type Aliases](https://developer.lsst.io/cpp/api-docs.html#cpp-doxygen-class-structure)  
     * [Documenting Enumerated Types](https://developer.lsst.io/cpp/api-docs.html#cpp-doxygen-enum-structure)  
