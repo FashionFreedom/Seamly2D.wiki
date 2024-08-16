@@ -21,6 +21,7 @@ For developer issues, questions, and concerns, please post to our repo's [discus
 * [Qt6](https://github.com/FashionFreedom/Seamly2D/wiki/Qt6)  
 
 **4. Documentation**  
+* [Developer Readme](https://github.com/FashionFreedom/Seamly2D/blob/develop/.github/README-DEVELOPER.md)
 * [Doxygen docs](https://fashionfreedom.github.io/Seamly2D/)
 * Commenting C++ code -- The Rubin Observatory has an excellent guide [here](https://developer.lsst.io/cpp/api-docs.html)  
     * [Documenting Classes and Type Aliases](https://developer.lsst.io/cpp/api-docs.html#cpp-doxygen-class-structure)  
