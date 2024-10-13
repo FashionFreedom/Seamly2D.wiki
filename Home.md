@@ -39,7 +39,7 @@ For developer issues, questions, and concerns, please post to our repo's [discus
 * [Using Other Methods](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Outside-Methods)  
 
 **6. In-App Documentation**
-* [In-App Documentation](https://github.com/FashionFreedom/Seamly2D/wiki/Classes)  
+* [In-App Documentation](https://github.com/FashionFreedom/Seamly2D/wiki/Modifying-the-In%E2%80%90App-documentation)  
 
 **7. Code details**
 * [Classes](https://github.com/FashionFreedom/Seamly2D/wiki/Classes)  
