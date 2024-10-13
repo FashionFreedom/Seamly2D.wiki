@@ -38,8 +38,11 @@ For developer issues, questions, and concerns, please post to our repo's [discus
 * [Using Text Editors](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Text-Editors)  
 * [Using Other Methods](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Outside-Methods)  
 
-**6. Code details**
+**6. In-App Documentation**
+* [In-App Documentation](https://github.com/FashionFreedom/Seamly2D/wiki/Classes)  
+
+**7. Code details**
 * [Classes](https://github.com/FashionFreedom/Seamly2D/wiki/Classes)  
 
-**7. Misc**    
+**8. Misc**    
 * [GUI Screenshots](https://github.com/FashionFreedom/Seamly2D/wiki/screenshots)  
