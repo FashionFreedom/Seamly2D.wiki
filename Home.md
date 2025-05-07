@@ -46,3 +46,8 @@ For developer issues, questions, and concerns, please post to our repo's [discus
 
 **8. Misc**    
 * [GUI Screenshots](https://github.com/FashionFreedom/Seamly2D/wiki/screenshots)  
+
+**9. Logos  
+
+![Seamly-Systems-Icon-padded-128x128](https://github.com/user-attachments/assets/d8cfe4ea-3c7e-4da0-83ab-14743ffbefb6)
+
