@@ -34,7 +34,7 @@ For developer issues, questions, and concerns, please post to our repo's [discus
 
 **5. Translations** 
 * [General translation guidelines](https://github.com/FashionFreedom/Seamly2D/wiki/General-translation-guidelines)
-* [Using Weblate (preferred method)]
+* [Using Weblate (preferred method)](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-with-Weblate)
 * [Using QtLinguist](https://github.com/FashionFreedom/Seamly2D/wiki/Translation-with-context-using-QtLinguist-(preferred-method))  
 * [Using Text Editors](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Text-Editors)  
 * [Using Other Methods](https://github.com/FashionFreedom/Seamly2D/wiki/Translations-Outside-Methods)  
