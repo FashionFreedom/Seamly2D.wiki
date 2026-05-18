@@ -35,7 +35,7 @@ For developer issues, questions, and concerns, please post to our repo's [discus
 **5. Translations** 
 * [[General translation guidelines|General-translation-guidelines]]
 * [[Using Weblate (preferred method)|Translations-with-Weblate]]
-* [[Using QtLinguist|Translation-with-context-using-QtLinguist-(preferred-method)]]
+* [[Using QtLinguist|Translation-with-context-using-QtLinguist]]
 * [[Using Text Editors|Translations-Text-Editors]]
 * [[Using Other Methods|Translations-Outside-Methods]]
 
