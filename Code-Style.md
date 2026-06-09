@@ -1,7 +1,20 @@
 [Return Home](https://github.com/FashionFreedom/Seamly2D/wiki)
 
-## Create great code that's readable and maintainable
-* Under construction
+## Code Style
 
+###  Create great code that's readable and maintainable
 
-![https://i.guim.co.uk/img/media/8251b4e7c2be07453e89b8c0c70618d2c8223fa5/0_39_3500_2101/master/3500.jpg?width=620&quality=45&dpr=2&s=none](https://i.guim.co.uk/img/media/8251b4e7c2be07453e89b8c0c70618d2c8223fa5/0_39_3500_2101/master/3500.jpg?width=620&quality=45&dpr=2&s=none)
+* Applies to new and edited code going forward (as of 2026/06/09)
+* Follow JSF code styling for readability and maintainability
+
+* Exceptions, our code uses this to identify functions:
+  * variables: snake_case (JSF compliant)
+  * functions: lower_Camel_Case (Seamly variant)
+  * classes: Upper_Camel_Case (JSF compliant)
+
+* Notable features:
+  * pointers: int* correct_pointer (bind the asterisk to the type not the name)
+  * braces: sit on a new line, can't be omitted
+  * line limit: 120 chars max
+  * indents: spaces, no tabs, for uniformity in rendering
+  * comments: single line // only, not /*...*/ multiline to prevent accidently nesting
