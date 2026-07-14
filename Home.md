@@ -16,7 +16,7 @@ For developer issues, questions, and concerns, please post to our repo's [discus
 * [[Releases|Releases]]
 
 **3. Build**  
-* [[Qt5|Qt]]
+* [[Qt6|Qt]]
 * [[Code signing|Code-signing]]
 * [[Qt6|Qt6]]
 
