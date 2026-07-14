@@ -15,7 +15,3 @@
 ** _Notes:_ 
 * We've recently implemented a Rolling Release versioning method with Pre-Releases created from feature branches, and Releases created weekly. 
 * Currently we work from 'develop' branch to create feature branches. Our move to continuous deployment Rolling Releases means that we should work from 'master'. We'll make this change from 'develop' to 'master' soon.
-
-
-
-![](https://media.npr.org/assets/img/2021/08/08/ap_21220214216260-b2d69081629a008c3467add8e86cc52f58cbc804-s900-c85.webp)
